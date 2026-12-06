@@ -1,0 +1,6 @@
+{
+  "name": "Go Fish Agency",
+  "description": "Entertainment reimagined. A portfolio website for Go Fish agency.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
